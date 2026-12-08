@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.15.3](https://github.com/oxc-project/oxc-toml/compare/v0.15.2...v0.15.3) - 2026-12-08
+
+### Other
+
+- _(deps)_ update rust crates and security-action ([#165](https://github.com/oxc-project/oxc-toml/pull/165))
+- add the release profile oxc uses ([#163](https://github.com/oxc-project/oxc-toml/pull/163))
+
 ## [0.15.2](https://github.com/oxc-project/oxc-toml/compare/v0.15.1...v0.15.2) - 2026-11-20
 
 ### Added
